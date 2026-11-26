@@ -1,0 +1,27 @@
+Detector,Approach,Kernel,Sigma,Edge pixels,Components
+Sobel,baseline,-,-,26219,5439
+Sobel,A1,5x5,0.8,26215,1566
+Sobel,A2,5x5,0.8,26215,1211
+Sobel,A1,5x5,1.5,26215,338
+Sobel,A2,5x5,1.5,26215,325
+Sobel,A1,7x7,1.0,26215,812
+Sobel,A2,7x7,1.0,26215,685
+Sobel,A1,7x7,2.0,26215,109
+Sobel,A2,7x7,2.0,26215,104
+Sobel,A1,11x11,1.5,26215,210
+Sobel,A2,11x11,1.5,26215,193
+Sobel,A1,11x11,3.0,26215,58
+Sobel,A2,11x11,3.0,26215,32
+Canny,baseline,-,-,90520,3801
+Canny,A1,5x5,0.8,26277,314
+Canny,A2,5x5,0.8,149379,343
+Canny,A1,5x5,1.5,7887,78
+Canny,A2,5x5,1.5,172677,93
+Canny,A1,7x7,1.0,13458,164
+Canny,A2,7x7,1.0,163937,137
+Canny,A1,7x7,2.0,6256,50
+Canny,A2,7x7,2.0,182602,61
+Canny,A1,11x11,1.5,7064,52
+Canny,A2,11x11,1.5,178570,64
+Canny,A1,11x11,3.0,3525,23
+Canny,A2,11x11,3.0,195183,32
